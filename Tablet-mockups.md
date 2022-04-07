@@ -27,6 +27,8 @@ First tablet mock-ups of the app.
 ![transfer-vehicle-tablet](https://user-images.githubusercontent.com/92544264/162254059-f147c7ab-ff5c-48c3-9d64-672a9b5df2c3.png)
 
 # Add vehicle data
+![addCarData-tablet](https://user-images.githubusercontent.com/92544264/162274086-b916238a-8a97-4b49-8678-63dba40d2501.png)
+
 # Update vehicle data
 
 
