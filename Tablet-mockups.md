@@ -29,7 +29,6 @@ First tablet mock-ups of the app.
 # Add vehicle data
 ![addCarData-tablet](https://user-images.githubusercontent.com/92544264/162274086-b916238a-8a97-4b49-8678-63dba40d2501.png)
 
-# Update vehicle data
 
 
 
