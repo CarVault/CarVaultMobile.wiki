@@ -13,6 +13,8 @@ First tablet mock-ups of the app.
 ![nav-menu-tablet](https://user-images.githubusercontent.com/92544264/162254407-9f16e226-c039-4c0b-9179-e2a13f74a0b1.png)
 
 # User profile
+![profile-tablet](https://user-images.githubusercontent.com/92544264/162265926-67a86af8-eea3-4b02-9072-b2158a29fdfc.png)
+
 
 # Search vehicle
 ![search-vehicle-tablet](https://user-images.githubusercontent.com/92544264/162254427-288ba3c4-5a85-4fc4-8b97-19c94bf0286a.png)
