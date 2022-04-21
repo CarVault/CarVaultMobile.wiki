@@ -1,5 +1,3 @@
-# CORRUTINAS
-
 A continuación se detallan las corrutinas a añadir en la aplicación:
 
 ### PANTALLA DE REGISTRO DE USUARIO
