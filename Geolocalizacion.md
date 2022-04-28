@@ -1,0 +1,1 @@
+Dado que no vamos emplear geolocalizacion en nuestra app, no necesitamos integrar dicho servicio.
