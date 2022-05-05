@@ -8,6 +8,6 @@ Definición de necesidades y funcionalidades de almacenamiento que tenemos en la
 - Para el sistema de autenticación se utiliza firebase
 
 ## Archivos específicos de la app:
-- Se almacenará en la propia app la configuración propia de la app que realice cada usuario.
+- Se almacenará en la propia app (terminal) la configuración propia de la app que realice cada usuario.
 
 
