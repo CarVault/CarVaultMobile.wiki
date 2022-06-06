@@ -7,7 +7,16 @@ Hemos pensado que Blockchain es una tecnología bastante acertada para nuestro c
 # Smart Contracts
 El primer paso para el desarrollo es crear la lógica del contrato inteligente. Contamos con dos contratos inteligentes:
 ## CarVault.sol
-Este es el contrato principal de la aplicación.
+Este es el contrato principal de la aplicación. Contiene los métodos:
+1. CreateCar: Creación de coches.
+2. ChangeOwnership: Cambio de propietario del coche.
+3. UpdateCv: Actualización de los caballos del coche.
+4. UpdateKms: Actualización de los kilómetros del coche.
+5. UpdateKmsAndCv: Actualización de los kilómetros y caballos del coche.
+6. AddDocument: Se añade el id de los documentos a la lista de documentos que contiene cada coche.
+7. DeleteCar: Borrado del coche especificado.
+8. DeleteDocument: Borrado del documento especificado. 
+9. Conjunto de getters del coche.
 [CarVault.sol](https://github.com/CarVault/CarVaultBack/blob/main/src/main/resources/solidity/contracts/CarVault.sol)
 ## Ownable.sol
 Este es un contrato complementario con el cual aseguramos que solo nosotros podemos acceder a los metodos del contrato.
