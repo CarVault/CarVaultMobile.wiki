@@ -2,4 +2,4 @@ Definición de elementos multimedia.
 
 ## Fotos
 
-Estará disponible la funcionalidad de la cámara del dispositivo al editar un vehículo con el fin de añadir más información.
+Al editar un vehículo estará disponible la funcionalidad de la cámara del dispositivo, con el fin de añadir más información ya sean documentos o fotografías propias del vehículo.
