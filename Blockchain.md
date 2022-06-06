@@ -5,7 +5,7 @@ Hemos pensado que Blockchain es una tecnología bastante acertada para nuestro c
 2. Aumentando el valor del coche del vendedor, ya que este posee la información contrastada del vehículo cómo activo, pudiendo este venderlo a un precio más alto.
 
 # Smart Contracts
-El primer paso para el desarrollo es crear la lógica del contrato inteligente. Contamos con dos contratos inteligentes:
+Contamos con dos contratos inteligentes:
 ## CarVault.sol
 Este es el contrato principal de la aplicación. Contiene los métodos:
 1. CreateCar: Creación de coches.
