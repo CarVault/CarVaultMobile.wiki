@@ -17,7 +17,7 @@ Este es el contrato principal de la aplicación. Contiene los métodos:
 7. DeleteCar: Borrado del coche especificado.
 8. DeleteDocument: Borrado del documento especificado. 
 9. Conjunto de getters del coche.
-[CarVault.sol](https://github.com/CarVault/CarVaultBack/blob/main/src/main/resources/solidity/contracts/CarVault.sol)
+10. Link al código: [CarVault.sol](https://github.com/CarVault/CarVaultBack/blob/main/src/main/resources/solidity/contracts/CarVault.sol)
 ## Ownable.sol
 Este es un contrato complementario con el cual aseguramos que solo nosotros podemos acceder a los metodos del contrato.
-[Ownable.sol](https://github.com/CarVault/CarVaultBack/blob/main/src/main/resources/solidity/contracts/Ownable.sol)
+1. Link al código: [Ownable.sol](https://github.com/CarVault/CarVaultBack/blob/main/src/main/resources/solidity/contracts/Ownable.sol)
