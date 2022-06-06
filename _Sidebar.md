@@ -28,4 +28,4 @@
 [ux]: https://github.com/CarVault/CarVaultMobile/wiki/UX
 [multimedia]: https://github.com/CarVault/CarVaultMobile/wiki/Multimedia
 [External]: https://github.com/CarVault/CarVaultMobile/wiki/External-APIs
-[Blockchain]: 
+[Blockchain]: https://github.com/CarVault/CarVaultMobile/wiki/Blockchain
