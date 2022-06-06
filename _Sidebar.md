@@ -9,6 +9,7 @@
 * [Tablet mockups][tabletmock]
 * [Corrutinas][corrutinas]
 * [Geolocalizacion][geo]
+* [Funcionalidad de almacenamiento][almacenamiento]
 * [UX][ux]
 
 [home]: https://github.com/CarVault/CarVaultMobile/wiki
@@ -20,4 +21,5 @@
 [tabletmock]: https://github.com/CarVault/CarVaultMobile/wiki/Tablet-mockups
 [corrutinas]: https://github.com/CarVault/CarVaultMobile/wiki/Corrutinas
 [geo]: https://github.com/CarVault/CarVaultMobile/wiki/Geolocalizacion
+[almacenamiento]: https://github.com/CarVault/CarVaultMobile/wiki/Funcionalidades-de-almacenamiento
 [ux]: https://github.com/CarVault/CarVaultMobile/wiki/UX
