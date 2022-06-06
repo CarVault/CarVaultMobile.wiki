@@ -11,6 +11,7 @@
 * [Geolocalizacion][geo]
 * [Funcionalidad de almacenamiento][almacenamiento]
 * [UX][ux]
+* [External APIs][External]
 
 [home]: https://github.com/CarVault/CarVaultMobile/wiki
 [team]: https://github.com/CarVault/CarVaultMobile/wiki/Equipo-CarChain
@@ -23,3 +24,4 @@
 [geo]: https://github.com/CarVault/CarVaultMobile/wiki/Geolocalizacion
 [almacenamiento]: https://github.com/CarVault/CarVaultMobile/wiki/Funcionalidades-de-almacenamiento
 [ux]: https://github.com/CarVault/CarVaultMobile/wiki/UX
+[External]: https://github.com/CarVault/CarVaultMobile/wiki/External-APIs
