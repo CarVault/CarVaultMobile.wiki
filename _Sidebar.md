@@ -11,6 +11,7 @@
 * [Geolocalizacion][geo]
 * [Funcionalidad de almacenamiento][almacenamiento]
 * [UX][ux]
+* [Multimedia][multimedia]
 * [External APIs][External]
 
 [home]: https://github.com/CarVault/CarVaultMobile/wiki
@@ -24,4 +25,5 @@
 [geo]: https://github.com/CarVault/CarVaultMobile/wiki/Geolocalizacion
 [almacenamiento]: https://github.com/CarVault/CarVaultMobile/wiki/Funcionalidades-de-almacenamiento
 [ux]: https://github.com/CarVault/CarVaultMobile/wiki/UX
+[multimedia]: https://github.com/CarVault/CarVaultMobile/wiki/Multimedia
 [External]: https://github.com/CarVault/CarVaultMobile/wiki/External-APIs
