@@ -13,7 +13,7 @@
 * [UX][ux]
 * [Multimedia][multimedia]
 * [External APIs][External]
-* [Blockchain] [Blockchain]
+* [Blockchain]
 
 [home]: https://github.com/CarVault/CarVaultMobile/wiki
 [team]: https://github.com/CarVault/CarVaultMobile/wiki/Equipo-CarChain
