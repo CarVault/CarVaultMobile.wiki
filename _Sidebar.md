@@ -16,7 +16,7 @@
 * [Blockchain]
 
 [home]: https://github.com/CarVault/CarVaultMobile/wiki
-[team]: https://github.com/CarVault/CarVaultMobile/wiki/Equipo-CarChain
+[team]: https://github.com/CarVault/CarVaultMobile/wiki/Equipo-de-CarVault
 [arq]: https://github.com/CarVault/CarVaultMobile/wiki/Arquitectura
 [mockup]: https://github.com/CarVault/CarVaultMobile/wiki/Mock-ups
 [kmockup]: https://github.com/CarVault/CarVaultMobile/wiki/Kotlin-mockups
